@@ -1,4 +1,3 @@
-# REST API Endpoints
 ## ?maplist
 Returns all maps that the user has access to (public/private).
 
