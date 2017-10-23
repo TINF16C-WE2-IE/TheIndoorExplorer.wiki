@@ -14,16 +14,16 @@
             "x":number,
             "y":number
           }
-        },
-        ...
+        }
+        /*...*/
       ],
       "portals":[  
-        ...
+        /*...*/
       ]
     }
   ],
-  "visibility":number, /*is this a public map?*/
-  "permission":number, /*user read (0)/write (1) permission*/
+  "visibility":number, /* is this a public map? */
+  "permission":number, /* user read (0)/write (1) permission */
   "favorite":boolean
 }
 ```
