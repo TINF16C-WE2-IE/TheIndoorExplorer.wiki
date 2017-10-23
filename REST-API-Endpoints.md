@@ -44,3 +44,9 @@ none
 ```
 {"id":12,"username":"test@nubenum.de"}
 ```
+
+## ?logout
+Log out user.
+
+#### Request Params
+none
