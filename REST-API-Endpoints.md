@@ -103,6 +103,33 @@ indoor-explorer@nubenum.de
 | --- | --- |
 | session_cookie | |
 
+### /map/{mapid}/publish
+---
+##### ***POST***
+**Summary:** Publish map
+
+**Description:** Request review in order to publish map.
+
+**Parameters**
+
+| Name | Located in | Description | Required | Schema |
+| ---- | ---------- | ----------- | -------- | ---- |
+| mapid | path | Map ID | Yes | number |
+
+**Responses**
+
+| Code | Description |
+| ---- | ----------- |
+| 204 | success |
+| 404 | no map with this id exists or the access was denied |
+| 418 | you need to supply coffee |
+
+**Security**
+
+| Security Schema | Scopes |
+| --- | --- |
+| session_cookie | |
+
 ### /user
 ---
 ##### ***GET***
